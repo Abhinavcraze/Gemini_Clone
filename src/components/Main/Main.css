@@ -1,0 +1,209 @@
+.main{
+  flex : 1;
+  min-height : 100vh;
+  padding-bottom : 15vh;
+  position : relative;
+}
+
+.main .nav{
+  display : flex;
+  align-items : center;
+  justify-content : space-between;
+  font-size : 22px;
+  padding : 20px;
+  color: peru;
+}
+
+.main .nav img{
+  width : 50px;
+  border-radius : 50%;
+
+}
+
+.main-container{
+  max-width : 900px;
+  margin : auto;
+}
+
+.main .greet{
+  margin : 50px 0px;
+  font-size : 40px;
+  color :rgb(130, 19, 182);
+  font-weight : 500;
+  padding : 20px;
+}
+
+.main .greet span{
+  background : -webkit-linear-gradient(16deg,#4b90ff,red);
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+}
+
+.main-container .cards {
+  display : grid;
+  grid-template-columns : repeat(auto-fill, minmax(180px,1fr)); 
+  gap : 15px;
+  padding : 20px;
+}
+
+.main .card{
+  height : 200px;
+  padding : 10px;
+  background-color: #f0f4f9;
+  border-radius : 10px;
+  position : relative;
+  cursor : pointer;
+}
+
+.main .card p{
+  color : rgb(36, 144, 207);
+  font-size : 20px;
+
+}
+
+.main .card img{
+  width: 40px;
+  height:40px;
+  padding : 5px;
+  position : absolute;
+  background-color: white;
+  border-radius : 20px;
+  bottom : 10px;
+  right : 10px;
+}
+
+
+.main .card:hover{
+  background-color : #dfe4ea;
+}
+
+.main-bottom{
+  position : absolute;
+  bottom : 0; 
+  width : 100%;
+  max-width : 900px;
+  padding : 0px 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.search-box{
+  display : flex;
+  align-items : center;
+  justify-content :space-between;
+  /* gap : 20px; */
+  background-color : #f0f4f9;
+  padding : 10px 15px;
+  border-radius : 50px;
+}
+
+.search-box .img1{
+  width : 27px;
+  height : 35px;
+  cursor : pointer;
+}
+
+.search-box input {
+  flex : 1;
+  margin-right: 10px;
+  background : transparent;
+  border : none;
+  outline : none;
+  /* padding : 8px; */
+  font-size : 18px;
+}
+
+/* Target the inner div containing the icons */
+.search-box > div {
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+}
+
+.main .bottom-info{
+  font-size : 13px;
+  margin : 15px auto;
+  text-align : center;
+  font-weight : 300;
+  bottom : 0;
+}
+
+.result{
+  padding : 0px 5%;
+  max-height : 70vh;
+  overflow-y : scroll;
+}
+
+.result::-webkit-scrollbar{
+  display: none;
+}
+.result img{
+  width : 40px;
+  height : 40px;
+  border-radius: 50%;
+}
+
+.result-title{
+  margin : 40px 0px;
+  display : flex;   /* To see the info in flex mode*/
+  align-items : center;
+  gap : 20px;
+}
+
+.result-data{
+  display : flex;
+  align-items : start;
+  gap : 20px;
+}
+
+.loader{
+  width : 100%;
+  display : flex;
+  flex-direction : column;
+  gap : 10px;
+}
+
+.loader hr {
+  border-radius : 4px;
+  border : none;
+  background-color: #f6f7f8;
+  background: linear-gradient(to right,#9ed7ff,white,#9ed7ff);
+  background-size: 800px 50px;
+  height : 20px;
+  animation : loader 3s infinite linear;
+}
+
+@keyframes loader{
+  0%{
+    background-position: -800px 0px;
+  }
+  100%{
+    background-position: 800px 0px;
+  }
+}
+
+.result p{
+  font-size : 17px;
+  font-weight : 300;
+  line-height : 1.5;
+}
+
+@media (max-width: 600px) {
+    .main-bottom {
+        /* Ensure the main container for the search box doesn't have excessive padding */
+        padding: 0 10px 20px;
+    }
+
+    .search-box {
+        padding: 8px 10px;
+        /* Reduce the font size slightly if necessary to save space */
+    }
+
+    .search-box input {
+        font-size: 14px;
+    }
+
+    .search-box img {
+        width: 18px; /* Slightly smaller icons for mobile */
+    }
+}
