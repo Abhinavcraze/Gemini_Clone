@@ -1,7 +1,7 @@
 import {createContext , useState} from 'react';
 import runChat from "../config/gemini";
 
-export const Context = createContext(); 
+const Context = createContext(); 
 
 const ContextProvider = (props) => {
 
@@ -98,3 +98,4 @@ const ContextProvider = (props) => {
 }
 
 export default ContextProvider
+export {Context}
